@@ -1,0 +1,17 @@
+{
+  "name": "Zer0p0int's Blog (static site)",
+  "install": "python3 --version",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8080 --bind 0.0.0.0",
+      "description": "Serves the generated Hexo static site at http://localhost:8080 from the repository root."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8080
+    }
+  ]
+}
